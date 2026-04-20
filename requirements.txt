@@ -1,0 +1,10 @@
+tensorflow
+pandas
+numpy
+matplotlib
+opencv-python
+kaggle
+pillow
+streamlit
+torch
+torchvision

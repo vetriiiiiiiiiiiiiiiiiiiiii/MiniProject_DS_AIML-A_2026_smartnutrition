@@ -1,0 +1,8 @@
+.mplconfig/
+__pycache__/
+*.pyc
+
+dataset/raw_data/**/*.zip
+
+# Local caches and temporary files
+*.lock

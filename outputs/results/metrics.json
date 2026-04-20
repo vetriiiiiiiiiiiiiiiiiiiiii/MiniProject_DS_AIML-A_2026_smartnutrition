@@ -1,0 +1,23 @@
+{
+  "accuracy": 0.8222222222222222,
+  "macro_precision": 0.8335334418667752,
+  "macro_recall": 0.8222222222222223,
+  "macro_f1_score": 0.8179488457812144,
+  "weighted_precision": 0.8335334418667751,
+  "weighted_recall": 0.8222222222222222,
+  "weighted_f1_score": 0.8179488457812144,
+  "classes": [
+    "bhatura",
+    "butter_chicken",
+    "dal_makhani",
+    "dum_aloo",
+    "lassi",
+    "naan",
+    "phirni",
+    "poha",
+    "rasgulla"
+  ],
+  "samples_evaluated": 90,
+  "dataset_summary_path": "D:\\data sci project\\MiniProject\\outputs\\results\\dataset_summary.json",
+  "training_history_path": "D:\\data sci project\\MiniProject\\outputs\\results\\training_history.csv"
+}

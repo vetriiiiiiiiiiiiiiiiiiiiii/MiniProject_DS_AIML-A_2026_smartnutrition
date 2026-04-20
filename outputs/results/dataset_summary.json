@@ -1,0 +1,30 @@
+{
+  "total_samples": 450,
+  "num_classes": 9,
+  "classes": [
+    "bhatura",
+    "butter_chicken",
+    "dal_makhani",
+    "dum_aloo",
+    "lassi",
+    "naan",
+    "phirni",
+    "poha",
+    "rasgulla"
+  ],
+  "split_counts": {
+    "train": 360,
+    "valid": 90
+  },
+  "class_counts": {
+    "bhatura": 50,
+    "butter_chicken": 50,
+    "dal_makhani": 50,
+    "dum_aloo": 50,
+    "lassi": 50,
+    "naan": 50,
+    "phirni": 50,
+    "poha": 50,
+    "rasgulla": 50
+  }
+}

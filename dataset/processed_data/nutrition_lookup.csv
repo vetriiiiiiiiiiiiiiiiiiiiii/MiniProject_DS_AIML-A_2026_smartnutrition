@@ -1,0 +1,10 @@
+food_name,calories,protein_g,fat_g,carbs_g,nutrition_source,match_type,match_score
+bhatura,793.2,1.63,82.56,10.73,Bhatura,exact,1.0
+butter_chicken,137.0,10.92,8.7,3.74,Butter chicken,exact,1.0
+dal_makhani,74.04,3.32,3.06,7.96,Dal makhani,exact,1.0
+dum_aloo,682.33,0.7,74.01,3.33,Dum aloo,exact,1.0
+lassi,18.84,1.35,0.72,1.86,Lassi (salted),exact,1.0
+naan,286.45,8.05,4.99,51.75,Naan,exact,1.0
+phirni,116.12,3.49,4.34,16.11,Phirni,exact,1.0
+poha,294.53,6.09,14.14,35.05,Poha,exact,1.0
+rasgulla,118.64,1.38,1.75,25.79,Rasgulla,exact,1.0
